@@ -8,7 +8,7 @@ Full-Stack Web Developer | Creative Marketing | MBA | [nicolesantarsiero.com](ht
 🧩 Emphasis on creativity, accessibility, and web analytics integration.
 
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 | | |
 |---|---|

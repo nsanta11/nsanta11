@@ -5,7 +5,7 @@ Full-Stack Web Developer | Creative Marketing | MBA | [nicolesantarsiero.com](ht
 
 🌵 I'm a Phoenix-based web developer specializing in modern web applications.
 
-Emphasis on creativity, accessibility, and web analytics integration.
+🧩 Emphasis on creativity, accessibility, and web analytics integration.
 
 
 ## 🛠️ Technical Skills
